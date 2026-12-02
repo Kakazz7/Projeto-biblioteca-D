@@ -2,6 +2,8 @@ import { useState } from "react";
 
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import SectionTitle from "./components/SectionTitle";
+import FeaturedBook from "./components/FeaturedBook";
 import FilterBar from "./components/FilterBar";
 import SearchBar from "./components/SearchBar";
 import BookList from "./components/BookList";
@@ -12,9 +14,14 @@ function App() {
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("Todos");
 
   return (
-    <div className="min-h-screen bg-slate-100 flex flex-col">
+    <div className="flex min-h-screen flex-col bg-slate-100">
       <Header />
+
       <Hero />
+
+      <SectionTitle />
+
+      <FeaturedBook />
 
       <FilterBar
         categoriaSelecionada={categoriaSelecionada}
