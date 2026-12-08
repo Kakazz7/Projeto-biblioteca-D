@@ -4,10 +4,6 @@ import { useState } from "react";
 import { books, genres } from "./data/books";
 
 import Header from "./components/Header";
-<<<<<<< HEAD
-import Hero from "./components/Hero";
-=======
->>>>>>> 827cdf4 (Restruturando o cod, nn tinha visto o doc da terefa, fui pelo tutorial kkk)
 import FilterBar from "./components/FilterBar";
 import BookGrid from "./components/BookGrid";
 import LoanPanel from "./components/LoanPanel";
@@ -92,16 +88,6 @@ function App() {
   }
 
   return (
-<<<<<<< HEAD
-    <div className="min-h-screen bg-slate-100 flex flex-col">
-      <Header />
-      <Hero />
-
-      <FilterBar
-        categoriaSelecionada={categoriaSelecionada}
-        setCategoriaSelecionada={setCategoriaSelecionada}
-      />
-=======
     <div className={temaEscuro ? "dark" : ""}>
       <div className="min-h-screen bg-white text-slate-900 transition-colors dark:bg-slate-950 dark:text-white">
         <Header
@@ -137,7 +123,6 @@ function App() {
               devolver={devolver}
             />
           </div>
->>>>>>> 827cdf4 (Restruturando o cod, nn tinha visto o doc da terefa, fui pelo tutorial kkk)
 
           <ReservationForm />
 
